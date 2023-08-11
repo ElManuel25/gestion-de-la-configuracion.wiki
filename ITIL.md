@@ -2,7 +2,7 @@
 
 ITIL (Biblioteca de Infraestructura de Tecnologías de Información) es un conjunto de conceptos y buenas prácticas utilizadas para gestionar servicios de tecnologías de la información, el desarrollo de tecnologías de la información y operaciones relacionadas.
 
-## Origen y Adopción
+## Origen
 
 Desarrollada en los años 1980, ITIL ganó amplia adopción en los años 1990. Su conocimiento llevó a estándares como ISO/IEC 20000, que abarca la gestión de servicios de TI.
 
@@ -10,7 +10,7 @@ Desarrollada en los años 1980, ITIL ganó amplia adopción en los años 1990. S
 
 ITIL se compone de varios libros, cada uno abordando áreas específicas de la gestión de TI. Incluye la "Gestión de Servicios de TI", aunque existen marcos similares. ITIL se integra en el estándar ISO 20000.
 
-## Beneficios de ITIL
+## Beneficios de ITIL para la gestión de la configuración
 
 1. **Comunicación Fortalecida:** ITIL proporciona un lenguaje común en TI, mejorando la comunicación.
 
@@ -28,7 +28,6 @@ ITIL se compone de varios libros, cada uno abordando áreas específicas de la g
 
 8. **Gestión de Servicios de TI:** Define niveles de servicio y alinea proveedores con el negocio.
 
-## Alcance de Beneficios
 
 ITIL beneficia tanto a grandes organizaciones con áreas de TI complejas como a pequeñas y medianas empresas, debido a su enfoque en principios de calidad.
 
